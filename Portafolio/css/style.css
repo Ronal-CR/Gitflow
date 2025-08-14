@@ -1,0 +1,11 @@
+.container{
+    background-color: azure;
+    width: fit-content;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+h1{
+    color: darkblue;
+    font-size: 24px;
+}
