@@ -1,0 +1,7 @@
+.siderbar{
+    background-color: lightgray;
+    width: fit-content;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: left;
+}
