@@ -5,3 +5,7 @@
     border-radius: 8px;
     text-align: left;
 }
+body{
+    padding: 20px;
+    height: 0px;
+}
